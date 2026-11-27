@@ -1,0 +1,35 @@
+.shopping {
+  background-color: rgb(23 27 61);
+}
+.shopping .shopping-t {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  position: relative;
+  font-size: clamp(40px, 80vw, 110px);
+  font-weight: 800;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #334155, #0ea5a4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h1 .Title {
+  position: absolute;
+  z-index: -1;
+  color: #0ea5e4;
+  filter: blur(35px);
+  opacity: 0.15;
+  user-select: none;
+}
+h1 .lineSpan {
+  position: absolute;
+  bottom: 25%;
+  width: 100px;
+  height: 4px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #0ea5a4, #c4b5fd);
+}
